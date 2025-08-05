@@ -41,3 +41,9 @@ const firebaseConfig = {
 * Копіюємо код та в плагіні заповнюємо поле privateKey
 
 ### Генерація Firebase Service Account (файл serviceAccountKey.json)
+
+* Переходимо у вкладку Service Accounts 
+* У Firebase Admin SDK натискаємо на кнопку «Generate new private key»
+* Підтверджуємо, натисканням на кнопку «Generate key»
+* Завантажуємо файл
+* Відкриваємо файл у текстовому редакторі, копіюємо вміст та вставляємо в поле плагіну «Firebase Service Account». Зберігаємо налаштування плагіну.
